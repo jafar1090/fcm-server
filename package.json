@@ -1,0 +1,10 @@
+{
+"name": "truepairs-server",
+"version": "1.0.0",
+"main": "index.js",
+"type": "module",
+"dependencies": {
+"firebase-admin": "^12.0.0",
+"axios": "^1.5.0"
+}
+}
